@@ -1,0 +1,10 @@
+.leaverequest-actions { 
+    display: flex;
+    gap:15px;
+}
+.leaverequest-actions #approved i{
+    color: green;
+}
+.leaverequest-actions #declined i{
+    color: red;
+}

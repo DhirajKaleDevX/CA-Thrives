@@ -1,0 +1,54 @@
+.emp-profile{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.emp-infos{
+    display: flex;
+    flex-direction: column;
+}
+#emp-email{
+    font-size: small;
+    margin-top: 3px;
+    color: grey;
+}
+.workingDays{
+    float: right;
+    display: flex;
+    width:max-content;
+    height: max-content;
+    margin: 15px;
+    padding: 10px;
+    border: 1px solid rgba(0,0,0,0.3);
+    border-radius: 5px;
+    gap: 5px;
+    align-items: center;
+    background-color: rgba(255,255,255,0.6);
+}
+#workingDays {
+    color: grey;
+    font-size: medium;
+}
+#workingNo {
+    color: black;
+    font-size: large;
+    font-weight: bold;
+}
+.month-data{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin:  0 15px;
+}
+.month-inputs select{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: fit-content;
+    padding: 10px;
+    border:1px solid rgba(0,0,0,0.4);
+    border-radius: 5px;
+    font-size: medium;
+    background-color: rgba(255,255,255,0.);
+    height: fit-content;
+}

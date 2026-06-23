@@ -1,0 +1,57 @@
+.Leave{
+width: 100%;
+padding: 20px;
+box-sizing: border-box;
+box-shadow: none;
+}
+.LeaveForm{
+
+    width: 100%;
+}
+
+.LeaveForm .leave-inputgroups{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.LeaveForm .leave-inputgroups label{
+   margin: 10px 10px;
+   color: rgba(0,0,0,0.7);
+}
+.LeaveForm .leave-inputgroups input{
+    padding: 10px; 
+    outline: none;
+    border: 1px solid grey;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    width: 100%;
+}
+.LeaveForm .leave-inputgroups button{
+    text-align: center;
+    /* width: 70px; */
+    padding: 10px;
+    border: none;
+    color: white;
+    background-color: rgb(18, 31, 211);
+    border-radius: 8px;
+    font-weight: 600;
+    margin-top: 20px;
+}
+.Leave h3{
+    font-size: 30px;
+    margin: 15px;
+}
+.Leave p{ 
+    margin-left: 10px;
+    color: rgba(0,0,0,0.5);
+    font-size: 1rem;
+}
+.LeaveForm .leave-inputgroups select{
+    padding: 10px; 
+    outline: none;
+    border: 1px solid grey;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    width: 100%;
+}

@@ -1,0 +1,140 @@
+.NavbarLayout{
+    display: flex;
+    justify-content: space-between;
+    align-items: center ;
+    margin: 0 10px 0 10px;
+    border-bottom: 0.5px solid rgba(0,0,0,0.1);
+    background-color: #fff;
+}
+.NavOptions{
+    width: 200px;
+   display: flex;
+   justify-content: space-around;   
+   align-items: center;     
+
+}
+.navLinks{
+    width: 300px;
+    display: flex;
+    gap: 10px;
+}
+.logo{
+    margin: 10px;
+}
+.navLinks a{ 
+    text-decoration: none;
+    background-color: #994BE2;
+    color: #fff;
+    padding: 8px 6px;
+    border-radius: 10px;
+    transition: all 0.3s ease-in-out;
+
+}
+
+.navLinks a:hover{
+    background-color: #7612d3;
+    color:aliceblue;
+    box-shadow:  0 0 10px #7612d3;
+}
+
+.profile-container {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    position: relative;
+}
+.ProfilePic{
+    width: 50px;
+    height: 50px;   
+    border-radius: 50%;
+    border: none;
+    background-color: #7612d3;
+    color: #fff;
+    font-weight: bolder;
+     object-fit: cover;
+     border: 2px solid #7612d3;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+.dropDown {
+    margin-top: 5px;
+      position: absolute;
+      top: 55px;
+      right: 0;
+      width: 200px;
+      height: 200px;
+      background-color:#fff;
+      border-radius: 5px;
+      border: 0.5px solid rgba(0,0,0,0.4);
+      box-shadow: 0 8px 15px rgba(0,0,0,0.5);
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-around;
+}
+.dropDown a {
+    text-decoration: none;
+
+}
+.profile{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    margin: 8px;
+}
+.user-detail p{
+    color: rgba(0,0,0,0.6);
+    font-size: small;
+    font-weight: 500;
+}
+.user-detail #Headline{
+    color: rgba(0,0,0,0.9);
+    margin-bottom: 5px;
+  font-size: medium;
+}
+.dropDown a{ 
+    padding: 10px 0;
+    color : rgba(0,0,0,0.8);
+    margin : 15px 5px  5px;
+    width: 100%;
+    height: 35px;
+    border-radius: 3px;
+    transition: all 0.2s ease-in-out;
+}
+.dropDown a i{
+    margin: 0  10px;
+}
+.dropDown a:hover{
+    background-color: rgb(41, 41, 247);
+    color: white;
+}
+.dropDown #logout-btn{
+    text-align: left;
+    padding: 10px 5px;
+    color : rgba(0,0,0,0.8);
+    margin : 15px 5px 15px 5px;
+    width: 100%;
+    height: 35px;
+    border-radius: 3px;
+    border: none;
+    background-color: white;
+    font-size: medium;
+    color: red;
+    transition: all 0.2s ease-in-out;
+}
+.dropDown #logout-btn i {
+    margin:  0 15px;
+
+}
+.dropDown #logout-btn:hover{
+   background-color: red;
+   color: white;
+}
+.checkedIn button{
+    border : none;
+    padding : 10px 25px;
+    background-color: green;
+    color: white;
+    border-radius: 5px;
+}

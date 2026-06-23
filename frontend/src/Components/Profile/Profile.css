@@ -1,0 +1,67 @@
+body {
+    background-color: rgb(236, 247, 255);
+}
+.description {
+    height: 60px;
+    margin: 35px 25px 35px 50px;
+    display:flex;
+    gap: 20px;
+}
+.description .back-arrow{
+    align-self: center;
+}
+.title{
+    margin-left: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+.main-content{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.user-data{
+   background-color: white;
+   box-shadow: 1px 1px 6px rgba(0,0,0,.15);
+   border-radius: 10px;
+    height: 400px;
+    width: 30%;
+}
+.main-content .user-data #data-heading{
+
+    font-weight: 500;
+    color: rgba(0,0,0,0.7);
+    font-size: medium;
+    margin: 20px 15px;
+}
+.main-content .user-data h3{
+    color: rgba(0,0,0,.9);
+}
+.dropdown{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin:15px;
+}
+.userName #user-role{
+    margin: 5px;
+    padding: 5px;
+    background-color: rgba(178, 211, 178,0.5);
+    color: green;
+    border-radius: 5px;
+    border: 0.5px solid green;
+   font-size: small;
+}
+.userName p i{
+    margin-right: 5px;
+}
+.main-content .user-data h4{
+    margin: 15px;
+}
+.main-content .user-data p{
+    margin: 15px;
+    font-weight: 500;
+    color: rgba(0,0,0,0.7);
+}

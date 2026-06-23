@@ -1,0 +1,266 @@
+body{
+   background:#f6f6f6;
+}
+.userManagement {
+    margin: 0;
+    display: flex;
+    gap: 15px;
+    min-height: 100vh;
+     
+
+}
+
+.main-Content{
+   background-color: #eaf4fb;
+   display: flex;
+   flex-direction: column;
+   justify-content: flex-start;
+   width: 80%;
+}
+.userTable{
+    width: 90%;
+    box-shadow: 1px 1px 8px rgba(0,0,0,0.065);
+    background-color: rgb(255, 255, 255);
+    margin: 50px auto;
+    border-radius:8px;
+   overflow:hidden;
+
+    /* padding: 50px; */
+}
+.add-btn{
+    width: 100px;
+    text-align: center;
+    margin: 15px 75px 0 0 ;
+    align-self: flex-end;
+    text-align: end;
+    text-decoration: none;
+    color: white;
+    background-color: rgb(36, 13, 212);
+    border: none;
+    box-shadow: 1px 1px 8px rgba(0,0,0,0.065);
+    font-weight: 500;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 5px;
+    transition: all 0.5s ease-in-out;
+}
+table{
+   width:100%;
+   border-collapse: collapse;
+   
+}
+thead{
+   background:#f8fafc;
+}
+tbody tr{
+   border-bottom:1px solid #e5e7eb;
+}
+th,td{
+    text-align:left;
+    
+   border:none;   /* border hata de */
+   padding:12px;
+}
+
+
+th{
+   text-align:left;
+   font-weight:400;
+   border-bottom: 0.5px solid rgba(0,0,0,0.3);
+    background: rgb(249 250 251);
+}
+
+.userTable tbody td button {
+    border: none;
+    background: none;
+    color: rgb(205, 55, 55);
+    font-size: medium;
+    padding: 8px 10px;
+    border-radius: 5px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+.userTable tbody td a{
+    text-decoration: none;
+    color: grey;
+    font-size: medium;
+    padding: 6px 10px;  
+    border-radius: 5px;
+}
+.userTable .links {
+    
+    display: flex;
+    justify-content: space-between;
+}
+
+.btn{
+    margin-top: 10px;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+}
+.add-btn:hover{
+     background-color: rgb(83, 63, 235);
+    color: #fff; 
+
+}
+
+img{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+#username{
+  font-size: small;
+  color: rgb(42, 42, 217);
+}
+.userName {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+.userContact{
+    margin: 10px 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.contacts{
+    color:rgba(0,0,0,0.5);
+    padding: 5px;
+    font-size: x-small;
+}
+.heading{
+    width: 90%;
+    margin: 50px auto;
+}
+.Title{
+    font-size: xx-large;
+    font-weight: 600;
+}
+.subTitle { 
+    margin: 3px;
+     color: rgba(0,0,0,0.5);
+}
+#Role{
+    font-size:12px;
+    font-weight: 500;
+    width:fit-content;
+    background-color: rgb(219 234 254);
+    padding: 5px 5px;
+    color: rgb(29 78 216);
+    border-radius: 5px;
+}
+#Status {
+        font-size:12px;
+    font-weight: 500;
+    width:fit-content;
+    background-color: rgba(124, 188, 124,0.5 );
+    padding: 5px 5px;
+    color: rgb(15, 103, 46);
+    border-radius: 5px;
+}
+#Date{
+     font-size:small;
+    font-weight: 500;
+    width:fit-content;
+    color: rgba(0,0,0,0.5);
+}
+.stats{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+    margin: 30px;
+}
+.totalUsers{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(131, 161, 231, 0.3);
+    color: blue;
+    border: 1px solid blue;
+    height: 70px;
+    width: 250px;
+    padding: 8px;
+    border-radius: 8px;
+
+    
+}
+.activeUsers{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(186, 218, 186,0.5);
+    border: 1px solid green;
+    color: green;
+    height: 70px;
+    width: 250px;
+    padding: 8px;
+    border-radius: 8px;
+    
+}
+.inActiveUsers{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(244, 210, 210,0.5);
+    border: 1px solid red;
+    color: rgb(186, 33, 33);
+    height: 70px;
+    width: 250px;
+    padding: 8px;
+    border-radius: 8px;
+
+
+}
+.totalRoles{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: rgba(232, 205, 232,0.5);
+    border: 1px solid purple;
+    color: purple;
+    height: 70px;
+    width: 250px;
+    padding: 8px;
+    border-radius: 8px;
+
+
+
+}
+.model-overlay{
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(0,0,0,0.5);
+}
+.model{
+    position: relative;
+    background-color: white;
+    width: 500px;
+    max-height: 90vh;
+    padding: 20px;
+    overflow-y: auto;
+    border-radius: 10px;
+}
+#cancel-btn {
+    float: right;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: medium;
+}
+

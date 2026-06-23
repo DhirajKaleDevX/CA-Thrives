@@ -1,0 +1,154 @@
+body{
+    background-color: #F5F7F9;
+}
+.client-mainContent{
+     
+    margin: 25px 20px;
+    width: 100%;
+}
+.clientData {
+    display: flex;
+    width: 100%;
+    max-height: 100vh;
+}
+.client-header {
+
+    width: 100%;
+    height: max-content;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+#main-clientHeading {
+    color: black;
+    font-size: xx-large;
+    font-weight: 600;
+}
+#clients-subHeading {
+    color: grey;
+}
+.clients-Headings{
+   display: flex;
+   flex-direction: column;
+   gap: 7px;
+}
+.clients-Actions{
+    margin-right: 10px;
+    display: flex;
+    gap: 25px;
+}
+#client-addBtn {
+    height: 50px;
+    background-color: rgb(58, 78, 255);
+    color: #F5F7F9;
+    border: none;
+    padding: 0px 15px;
+    border-radius: 5px;
+}
+#client-importBtn { 
+    height: 50px;
+     background-color: #e8edf3;
+    color: rgba(0,0,0,0.8);
+    border: 0.5px solid rgba(0,0,0,0.4);
+    font-weight: 500;
+    padding: 10px 35px;
+    border-radius: 5px;
+}
+.clients-Actions i{
+    margin-right: 10px;
+}
+.client-table{
+    margin-top: 45px;
+}
+thead th {
+        font-weight: 500;
+        background-color: rgba(230, 236, 243,0.6);
+        border-radius: 5px;
+}
+.clients-contacts{
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    font-size: small;
+   
+}
+#clients-email{ 
+    color: rgba(0,0,0,0.9);
+    font-weight: 300;
+}
+.clients-contacts i {
+    color: grey;
+}
+#clients-phone {
+    color: grey;
+}
+#clients-name {
+    color: rgb(24, 67, 255);
+    font-size: medium;
+    font-weight: 4  00;
+}
+#clients-name i {
+  margin-right: 10px;
+  background-color: #c3d5ea;
+  padding: 10px;
+  border-radius: 50%;
+}
+#clients-pan { 
+    font-size :x-small;
+    font-weight: 300;
+}
+#clients-role{ 
+    width: fit-content;
+    padding: 5px 10px;
+    border-radius: 15px;
+    background-color: rgba(0,0,0,0.3);
+    font-weight:500;
+    font-size: small;
+}
+#clients-risk {
+    color: #2bab6f;
+    width: fit-content;
+    padding: 5px 13px;
+    border-radius: 15px;
+    border: 1px solid #83cba9;
+    background-color: #d5e6de;
+}
+#clients-status {
+    color: #2bab6f;
+    width: fit-content;
+    padding: 5px 10px;
+    border-radius: 15px;
+    border: 1px solid #83cba9;
+    background-color: #d5e6de;
+}
+.clients-action{
+    display: flex;
+    gap: 10px;
+}
+#clients-edit {
+    font-size: medium;
+    color: rgba(0,0,0,0.6);
+}
+#clients-delete {
+    color:rgb(226, 41, 41);
+    font-size: medium
+}
+.client-modelOverlay {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background: rgba(0,0,0,0.5);
+}
+.client-model{
+    height: 90vh;
+    background-color: #fff;
+    width: 650px;
+    overflow-y: auto;
+    padding: 20px;
+    border-radius: 10px;
+}
