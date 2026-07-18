@@ -1,6 +1,6 @@
 Dhiraj Kale
 
-Aspiring MERN Stack Developer
+Complete  MERN Stack Project
 
 Tech Stack:
 - React
